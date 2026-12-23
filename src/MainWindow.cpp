@@ -609,8 +609,6 @@ void MainWindow::updateUI() {
     }
 
     for (auto* table : {teamsTable, playersTable, tournamentTable, winnersTable, athleteRatingTable}) {
-        // Столбцы сохраняют стандартную ширину, пока таблица пуста,
-        // и увеличиваются по содержимому после добавления записей.
         table->horizontalHeader()->setStretchLastSection(false);
         table->horizontalHeader()->setSectionResizeMode(QHeaderView::ResizeToContents);
         table->resizeColumnsToContents();
